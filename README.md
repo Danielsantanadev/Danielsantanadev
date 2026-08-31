@@ -58,6 +58,4 @@
 
 ---
 
-<div align="center">
-  <i>💡 Aberto a novas oportunidades — vamos conversar!</i>
-</div>
+
