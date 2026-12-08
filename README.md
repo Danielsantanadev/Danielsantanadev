@@ -20,7 +20,6 @@
 
 - 🚀 Desenvolvedor **Full Stack** com cerca de **2 anos** de experiência em aplicações corporativas
 - 💻 Trabalho no dia a dia com **Angular, C# e .NET**
-- 🔗 Experiência com integrações de **APIs bancárias e meios de pagamento**
 - ⚡ Foco em **performance**, qualidade de código e boas práticas de arquitetura
 - 📍 Jundiaí · SP — Brasil
 - 💬 Pergunte-me sobre **Angular, .NET e integrações de sistemas**
